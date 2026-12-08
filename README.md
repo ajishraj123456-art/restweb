@@ -490,7 +490,8 @@ footer p{
 ## OUTPUT:
 <img width="1672" height="941" alt="Fresh   Flavour Restaurant Page" src="https://github.com/user-attachments/assets/039b812b-b799-41e8-8912-c95e60f48138" />
 <img width="1669" height="942" alt="Warm Cream Restaurant Menu Page" src="https://github.com/user-attachments/assets/b131c5db-ffc8-4409-b40b-d4062957a3ee" />
-<img width="1666" height="944" alt="Administration Team Profile Dashboard" src="https://github.com/user-attachments/assets/2e0e3d22-9a1d-4e7d-9b5e-4e414ac62487" />
+<img width="1672" height="941" alt="Administration Team Restaurant Profiles" src="https://github.com/user-attachments/assets/517f8a17-4c47-4e4e-9d94-7617d7b0d8d9" />
+
 <img width="1662" height="946" alt="Elegant Indian Restaurant Contact Page" src="https://github.com/user-attachments/assets/21cae383-69cd-4b3d-a305-fe6b93feb4aa" />
 
 
