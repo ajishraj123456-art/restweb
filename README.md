@@ -1,5 +1,5 @@
 # Ex.06 Restaurant Website
-## Date: 26/12/2025
+## Date: 08/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
